@@ -1,0 +1,30 @@
+{
+    "name": "esoftdream/api",
+    "description": "Handle API response",
+    "type": "library",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Toto",
+            "email": "totoprayogo1916@gmail.com"
+        }
+    ],
+    "require-dev": {
+        "codeigniter4/framework": "^4"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "autoload": {
+        "psr-4": {
+            "Esoftdream\\Api\\": "src/"
+        },
+        "exclude-from-classmap": [
+            "**/Database/Migrations/**"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    }
+}
