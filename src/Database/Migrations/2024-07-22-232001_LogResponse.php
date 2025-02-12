@@ -32,7 +32,7 @@ class LogResponse extends Migration
             '`response_api_updated_datetime` datetime DEFAULT NULL',
         ]);
         $this->forge->addPrimaryKey('response_api_id');
-        $this->forge->createTable('log_response_api');
+        $this->forge->createTable('log_response_api', true);
 
         // response callback
         $this->forge->addField([
@@ -47,7 +47,7 @@ class LogResponse extends Migration
             '`response_callback_updated_datetime` datetime DEFAULT NULL',
         ]);
         $this->forge->addPrimaryKey('response_callback_id');
-        $this->forge->createTable('log_response_callback');
+        $this->forge->createTable('log_response_callback', true);
     }
 
     public function down()
