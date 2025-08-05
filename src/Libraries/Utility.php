@@ -1,6 +1,6 @@
 <?php
 
-namespace Esoftdream\Api\Helpers;
+namespace Esoftdream\Api\Libraries;
 
 use ReflectionMethod;
 use InvalidArgumentException;
@@ -13,7 +13,7 @@ use InvalidArgumentException;
  * @package Esoftdream\Api\Helpers
  * @author Esoftdream Team
  */
-class ApiHelper
+class Utility
 {
     /**
      * Headers to be excluded from cURL commands and HTTP requests
@@ -168,36 +168,5 @@ class ApiHelper
         }
 
         return $cleanedUrl;
-    }
-}
-
-// Backward compatibility functions (deprecated - use class methods instead)
-if (!function_exists('generate_curl_command')) {
-    /**
-     * @deprecated Use ApiHelper::generateCurlCommand() instead
-     */
-    function generate_curl_command(string $methodType, string $url, array $headers, string $body): string
-    {
-        return ApiHelper::generateCurlCommand($methodType, $url, $headers, $body);
-    }
-}
-
-if (!function_exists('generate_http_request')) {
-    /**
-     * @deprecated Use ApiHelper::generateHttpRequest() instead
-     */
-    function generate_http_request(string $method, array $headers): string
-    {
-        return ApiHelper::generateHttpRequest($method, $headers);
-    }
-}
-
-if (!function_exists('get_class_method_details')) {
-    /**
-     * @deprecated Use ApiHelper::getClassMethodDetails() instead
-     */
-    function get_class_method_details($object): array
-    {
-        return ApiHelper::getClassMethodDetails($object);
     }
 }
