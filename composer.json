@@ -1,8 +1,8 @@
 {
-    "name": "esoftdream/response",
+    "name": "esoftdream/api",
     "description": "Handle API response",
-    "type": "library",
     "license": "proprietary",
+    "type": "library",
     "authors": [
         {
             "name": "Toto",
@@ -16,8 +16,11 @@
     "prefer-stable": true,
     "autoload": {
         "psr-4": {
-            "Esoftdream\\Response\\": "src/"
+            "Esoftdream\\Api\\": "src/"
         },
+        "files": [
+            "src/Helpers/api_helper.php"
+        ],
         "exclude-from-classmap": [
             "**/Database/Migrations/**"
         ]
