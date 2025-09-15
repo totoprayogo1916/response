@@ -15,6 +15,9 @@
     "minimum-stability": "stable",
     "prefer-stable": true,
     "autoload": {
+        "files": [
+            "src/Helpers/api_helper.php"
+        ],
         "psr-4": {
             "Esoftdream\\Api\\": "src/"
         },
